@@ -1,1 +1,1 @@
-Welcome to the wiki2 wiki!
+# This is a POC github wiki!
